@@ -1,0 +1,66 @@
+import { Product } from "@/types";
+
+export const productsVape: Product[] = [
+  {
+    id: "v-prod-01",
+    name: "Pod XROS 3 Mini",
+    category: "Pods",
+    sku: "VX3M-001",
+    boutique: "Boutique Centre-Ville",
+    price: 32.9,
+    stock: 18,
+    status: "ok",
+    variants: [
+      { id: "v-01", taille: "3ml", couleur: "Black", stock: 8 },
+      { id: "v-02", taille: "3ml", couleur: "Silver", stock: 10 },
+    ],
+  },
+  {
+    id: "v-prod-02",
+    name: "E-liquide Fruits Rouges 10ml",
+    category: "E-liquides",
+    sku: "ELIQ-010",
+    boutique: "Boutique Mall",
+    price: 5.9,
+    stock: 120,
+    status: "ok",
+    variants: [{ id: "v-03", taille: "10ml", couleur: "N/A", stock: 120 }],
+  },
+  {
+    id: "v-prod-03",
+    name: "Résistance GTX 0.8Ω",
+    category: "Résistances",
+    sku: "GTX-08",
+    boutique: "Boutique Centre-Ville",
+    price: 3.5,
+    stock: 35,
+    status: "low",
+    variants: [{ id: "v-04", taille: "Pack x1", couleur: "N/A", stock: 35 }],
+  },
+  {
+    id: "v-prod-04",
+    name: "Puff CBD 500 mg",
+    category: "CBD",
+    sku: "PUFF-CBD-500",
+    boutique: "Boutique Mall",
+    price: 14.9,
+    stock: 24,
+    status: "ok",
+    variants: [
+      { id: "v-05", taille: "500mg", couleur: "Menthe", stock: 12 },
+      { id: "v-06", taille: "500mg", couleur: "Fruits", stock: 12 },
+    ],
+  },
+  {
+    id: "v-prod-05",
+    name: "Chargeur USB-C Vape",
+    category: "Accessoires",
+    sku: "USB-C-VAPE",
+    boutique: "Boutique Centre-Ville",
+    price: 9.9,
+    stock: 40,
+    status: "ok",
+    variants: [{ id: "v-07", taille: "Unique", couleur: "Noir", stock: 40 }],
+  },
+];
+
